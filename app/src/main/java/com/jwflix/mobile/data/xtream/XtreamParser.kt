@@ -43,7 +43,8 @@ object XtreamParser {
         val user = root["user_info"] as? JsonObject ?: throw NotXtream()
         val status = user.str("status")
         if (user.str("auth") == "0" || user.str("auth") == "false") throw LoginRejected(status)
-        if (status != null && !status.equals("Active", true) && !status.equals("Trial", true)) throw LoginRejected(status)
+        // Cada painel inventa nomes para "ativa"; só os que significam conta fechada barram a entrada.
+        if (status?.lowercase() in setOf("expired", "banned", "disabled")) throw LoginRejected(status)
         return AccountInfo(
             status = status,
             expiresAtSec = user.str("exp_date")?.toLongOrNull()?.takeIf { it > 0 },
@@ -185,14 +186,29 @@ object XtreamParser {
     /** Lê a lista um item por vez: catálogos grandes passam de 100 MB e não cabem inteiros como árvore. */
     private fun <T : Any> objects(stream: InputStream, map: (JsonObject) -> T?): List<T> {
         val result = ArrayList<T>()
+        val input = if (stream.markSupported()) stream else stream.buffered()
         try {
-            json.decodeToSequence(stream, JsonElement.serializer(), DecodeSequenceMode.AUTO_DETECT).forEach { entry ->
+            // Alguns painéis mandam {"1": {...}, "2": {...}} no lugar de [{...}, {...}].
+            if (firstChar(input) == '{') {
+                val root = element(input) as? JsonObject ?: return result
+                root.values.forEach { entry -> (entry as? JsonObject)?.let(map)?.let(result::add) }
+                return result
+            }
+            json.decodeToSequence(input, JsonElement.serializer(), DecodeSequenceMode.AUTO_DETECT).forEach { entry ->
                 (entry as? JsonObject)?.let(map)?.let(result::add)
             }
         } catch (e: IllegalArgumentException) {
             throw NotXtream()
         }
         return result
+    }
+
+    private fun firstChar(input: InputStream): Char? {
+        input.mark(64)
+        var char: Int
+        do char = input.read() while (char == ' '.code || char == '\n'.code || char == '\r'.code || char == '\t'.code)
+        input.reset()
+        return if (char < 0) null else char.toChar()
     }
 
     private fun JsonObject.str(name: String): String? =

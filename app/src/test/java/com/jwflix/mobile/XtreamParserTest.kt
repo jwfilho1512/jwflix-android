@@ -83,6 +83,17 @@ class XtreamParserTest {
     }
 
     @Test
+    fun listaEmFormaDeObjeto() {
+        val items = XtreamParser.titles(Kind.LIVE, stream("""{"1":{"stream_id":1,"name":"A"},"2":{"stream_id":2,"name":"B"}}"""))
+        assertEquals(listOf("A", "B"), items.map { it.name })
+    }
+
+    @Test
+    fun statusComNomeDiferenteEntra() {
+        assertEquals("Ativo", XtreamParser.account(stream("""{"user_info":{"auth":1,"status":"Ativo"}}""")).status)
+    }
+
+    @Test
     fun itemRepetidoEntraUmaVezSo() {
         val items = XtreamParser.titles(Kind.LIVE, stream("""[{"stream_id":1,"name":"A"},{"stream_id":"1","name":"A de novo"},{"stream_id":2,"name":"B"}]"""))
         assertEquals(listOf("A", "B"), items.map { it.name })

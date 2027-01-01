@@ -1,6 +1,7 @@
 package com.jwflix.mobile
 
 import android.app.Application
+import android.os.Build
 import coil.ImageLoader
 import coil.ImageLoaderFactory
 import coil.disk.DiskCache
@@ -18,8 +19,12 @@ import com.jwflix.mobile.data.xtream.XtreamUrls
 import com.jwflix.mobile.player.PlayQueue
 import java.io.File
 import java.io.IOException
+import java.net.ConnectException
+import java.net.SocketTimeoutException
+import java.net.UnknownHostException
 import java.security.MessageDigest
 import java.util.concurrent.TimeUnit
+import javax.net.ssl.SSLException
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
@@ -107,7 +112,7 @@ class AppGraph(private val app: Application) {
     suspend fun login(server: String, user: String, pass: String) {
         val candidates = XtreamUrls.serverCandidates(server)
         if (candidates.isEmpty()) throw BadAddress()
-        var failure: Exception = BadAddress()
+        val failures = mutableListOf<Exception>()
         for (base in candidates) {
             val account = Account(base, user, pass)
             try {
@@ -115,17 +120,22 @@ class AppGraph(private val app: Application) {
                 accounts.save(account)
                 open(account).setInfo(info)
                 return
-            } catch (e: LoginRejected) {
-                throw e
             } catch (e: CancellationException) {
                 throw e
-            } catch (e: IOException) {
-                failure = e
-            } catch (e: NotXtream) {
-                failure = e
+            } catch (e: Exception) {
+                failures += e
             }
         }
-        throw failure
+        // Mostra a resposta de quem chegou mais longe, e não a da última tentativa.
+        throw failures.minBy { error ->
+            when (error) {
+                is LoginRejected -> 0
+                is HttpError -> 1
+                is NotXtream -> 2
+                is UnknownHostException -> 4
+                else -> 3
+            }
+        }
     }
 
     suspend fun refreshInfo() {
@@ -158,7 +168,8 @@ class AppGraph(private val app: Application) {
     }
 
     private companion object {
-        const val USER_AGENT = "JWFlix/1.0 (Android)"
+        // No mesmo formato do JWFlix de PC: há painéis que só respondem a agentes que começam com "Mozilla/5.0".
+        val USER_AGENT = "Mozilla/5.0 (Linux; Android ${Build.VERSION.RELEASE}) JWFlix/${BuildConfig.VERSION_NAME}"
     }
 }
 
@@ -176,12 +187,14 @@ fun friendlyError(error: Throwable): String = when (error) {
     is NotXtream -> "O servidor respondeu, mas não no formato Xtream Codes. Confira o endereço e a porta."
     is HttpError -> when (error.code) {
         401, 403 -> "O servidor recusou o acesso. Confira os dados ou o limite de telas da conta."
-        404 -> "O servidor não achou esse conteúdo."
+        404 -> "O servidor respondeu que isso não existe (erro 404)."
         in 500..599 -> "O servidor está com problema agora. Tente de novo em instantes."
         else -> "O servidor respondeu com erro ${error.code}."
     }
-    is java.net.SocketTimeoutException -> "O servidor demorou demais para responder."
-    is java.net.UnknownHostException -> "Não achei esse servidor. Confira o endereço e a sua internet."
+    is SocketTimeoutException -> "O servidor demorou demais para responder."
+    is UnknownHostException -> "A internet deste celular não conhece esse endereço. Confira se ele está igual ao do PC e teste no mesmo Wi-Fi."
+    is ConnectException -> "O endereço existe, mas a porta não respondeu. Confira o número depois dos dois-pontos."
+    is SSLException -> "O servidor não aceitou https. Tente o mesmo endereço começando com http://"
     is IOException -> "Não consegui falar com o servidor. Confira o endereço, a porta e a sua internet."
     else -> "Algo deu errado. Tente de novo."
 }

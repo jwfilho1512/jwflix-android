@@ -103,7 +103,8 @@ fun LoginScreen(graph: AppGraph) {
             } catch (e: CancellationException) {
                 throw e
             } catch (e: Exception) {
-                error = friendlyError(e)
+                // Mostrar o servidor tentado deixa um erro de digitação à vista. Usuário e senha não aparecem.
+                error = friendlyError(e) + (XtreamUrls.hostOf(server)?.let { " Servidor tentado: $it" } ?: "")
             } finally {
                 loading = false
             }

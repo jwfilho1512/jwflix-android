@@ -19,7 +19,25 @@ class XtreamUrlsTest {
     @Test
     fun comProtocoloRespeitaOQueFoiDigitado() {
         assertEquals(listOf("http://tv.example"), XtreamUrls.serverCandidates("http://tv.example/player_api.php?username=a"))
-        assertEquals(listOf("http://tv.example/painel"), XtreamUrls.serverCandidates("HTTP://tv.example/painel/get.php"))
+        assertEquals(listOf("http://tv.example/painel", "http://tv.example"), XtreamUrls.serverCandidates("HTTP://tv.example/painel/get.php"))
+    }
+
+    @Test
+    fun aceitaEnderecosTortos() {
+        assertEquals(listOf("http://tv.example:80"), XtreamUrls.serverCandidates("http://http://tv.example:80/"))
+        assertEquals(listOf("http://meu_servidor.example:8080"), XtreamUrls.serverCandidates("http://meu_servidor.example:8080"))
+        assertEquals(listOf("http://10.0.0.2:25461"), XtreamUrls.serverCandidates("\u200Bhttp://10.0.0.2:25461/c/"))
+        assertEquals("tv.example:8080", XtreamUrls.hostOf("http://tv.example:8080/get.php?username=ana&password=x"))
+    }
+
+    @Test
+    fun leOutrosFormatosDeLink() {
+        val ana = Account("http://tv.example:8080", "ana", "s3nha")
+        assertEquals(ana, XtreamUrls.fromPlaylistLink("http://tv.example:8080/playlist/ana/s3nha/m3u_plus"))
+        assertEquals(ana, XtreamUrls.fromPlaylistLink("http://tv.example:8080/live/ana/s3nha/123.ts"))
+        assertEquals(ana, XtreamUrls.fromPlaylistLink("Servidor: http://tv.example:8080 Usuário: ana Senha: s3nha Validade: 30 dias"))
+        assertEquals(ana, XtreamUrls.fromPlaylistLink("Sua lista: http://tv.example:8080/get.php?username=ana&password=s3nha&type=m3u_plus"))
+        assertNull(XtreamUrls.fromPlaylistLink("http://tv.example:8080"))
     }
 
     @Test
