@@ -45,7 +45,8 @@ def nodes():
 
 
 def find(label, exact=True):
-    for text, description, box in nodes():
+    """O último com esse nome: nos formulários, o rótulo vem antes do campo."""
+    for text, description, box in reversed(nodes()):
         for value in (text, description):
             if value == label or (not exact and label in value):
                 return box
@@ -76,6 +77,15 @@ def touch(x, y):
     adb("shell", "input", "tap", str(x), str(y))
 
 
+def write(text):
+    """Digita aos poucos: no emulador lento, um texto longo de uma vez perde letras."""
+    time.sleep(1)
+    for start in range(0, len(text), 4):
+        adb("shell", f"input text '{text[start:start + 4]}'")
+        time.sleep(0.25)
+    time.sleep(0.5)
+
+
 def shot(name):
     note(f"captura {name}")
     (OUT / f"{name}.png").write_bytes(adb("exec-out", "screencap", "-p", binary=True))
@@ -91,11 +101,12 @@ def main():
     adb("shell", "am", "start", "-W", "-n", f"{APP}/.MainActivity")
     time.sleep(4)
     shot("01-login")
-    tap("Servidor ou link da lista", exact=False)
-    time.sleep(1)
-    link = "http://10.0.2.2:8080/get.php?username=teste&password=senha-de-teste"
-    adb("shell", f"input text '{link}'")
-    time.sleep(1)
+    tap("Servidor ou link da lista")
+    write("http://10.0.2.2:8080")
+    tap("Usuário")
+    write("teste")
+    tap("Senha")
+    write("senha-de-teste")
     back()
     shot("02-login-preenchido")
     tap("Entrar")
@@ -142,7 +153,7 @@ def main():
     tap("Busca")
     time.sleep(1)
     tap("Buscar")
-    adb("shell", "input", "text", "noi")
+    write("noi")
     time.sleep(3)
     shot("14-busca")
     back()

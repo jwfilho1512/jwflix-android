@@ -57,6 +57,7 @@ import androidx.compose.ui.text.input.PasswordVisualTransformation
 import androidx.compose.ui.text.input.VisualTransformation
 import androidx.compose.ui.unit.dp
 import com.jwflix.mobile.AppGraph
+import com.jwflix.mobile.data.xtream.Account
 import com.jwflix.mobile.data.xtream.XtreamUrls
 import com.jwflix.mobile.friendlyError
 import com.jwflix.mobile.ui.components.Logo
@@ -88,8 +89,17 @@ fun LoginScreen(graph: AppGraph) {
         rise.animateTo(1f, tween(800, easing = FastOutSlowInEasing))
     }
 
+    fun fill(account: Account) {
+        server = account.base
+        user = account.user
+        pass = account.pass
+        filled = true
+    }
+
     fun submit() {
         if (loading) return
+        // Link digitado letra por letra: só dá para saber que ele está completo agora.
+        if (user.isBlank() || pass.isBlank()) XtreamUrls.fromPlaylistLink(server)?.let(::fill)
         if (server.isBlank() || user.isBlank() || pass.isBlank()) {
             error = "Preencha o servidor, o usuário e a senha."
             return
@@ -142,15 +152,15 @@ fun LoginScreen(graph: AppGraph) {
                     onNext = { focus.moveFocus(FocusDirection.Down) },
                 ) { text ->
                     error = null
-                    val account = XtreamUrls.fromPlaylistLink(text)
+                    // Só um texto que entrou de uma vez é um link colado. Enquanto a pessoa digita,
+                    // a senha ainda está pela metade e preencher agora cortaria o resto.
+                    val pasted = text.length - server.length > 8
+                    val account = if (pasted) XtreamUrls.fromPlaylistLink(text) else null
                     if (account == null) {
                         server = text
                         filled = false
                     } else {
-                        server = account.base
-                        user = account.user
-                        pass = account.pass
-                        filled = true
+                        fill(account)
                     }
                 }
                 AnimatedVisibility(filled) {
