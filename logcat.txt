@@ -1,0 +1,489 @@
+property "persist.device_config.runtime_native_boot.profilebootclasspath"
+01-01 23:30:32.424  2766  2766 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-01 23:30:32.424  2766  2766 I AndroidRuntime: Using default boot image
+01-01 23:30:32.424  2766  2766 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-01 23:30:32.424  2766  2766 I AndroidRuntime: Leaving lock profiling enabled
+01-01 23:30:32.424  2766  2766 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-01 23:30:32.487  2766  2766 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-01 23:30:32.810  2766  2766 D AndroidRuntime: Shutting down VM
+01-01 23:30:39.527   469   469 E netmgr  : qemu_pipe_open_ns:62: Could not connect to the 'pipe:qemud:network' service: Invalid argument
+01-01 23:30:39.527   469   469 E netmgr  : Failed to open QEMU pipe 'qemud:network': Invalid argument
+01-01 23:30:39.558  2785  2785 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-01 23:30:39.568   487   487 E wifi_forwarder: qemu_pipe_open_ns:62: Could not connect to the 'pipe:qemud:wififorward' service: Invalid argument
+01-01 23:30:39.568   487   487 E wifi_forwarder: RemoteConnection failed to initialize: RemoteConnection failed to open pipe
+01-01 23:30:39.569  2785  2785 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+01-01 23:30:39.569  2785  2785 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-01 23:30:39.569  2785  2785 I AndroidRuntime: Using default boot image
+01-01 23:30:39.569  2785  2785 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-01 23:30:39.569  2785  2785 I AndroidRuntime: Leaving lock profiling enabled
+01-01 23:30:39.569  2785  2785 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-01 23:30:39.691  2785  2785 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+01-01 23:30:45.856  2785  2785 D AndroidRuntime: Shutting down VM
+01-01 23:30:46.927  2803  2803 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-01 23:30:46.944  2803  2803 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+01-01 23:30:46.944  2803  2803 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-01 23:30:46.944  2803  2803 I AndroidRuntime: Using default boot image
+01-01 23:30:46.944  2803  2803 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-01 23:30:46.944  2803  2803 I AndroidRuntime: Leaving lock profiling enabled
+01-01 23:30:46.944  2803  2803 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-01 23:30:47.000  2803  2803 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-01 23:30:47.188  2803  2803 D AndroidRuntime: Shutting down VM
+01-01 23:30:54.003  2824  2824 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-01 23:30:54.020  2824  2824 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+01-01 23:30:54.020  2824  2824 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-01 23:30:54.020  2824  2824 I AndroidRuntime: Using default boot image
+01-01 23:30:54.020  2824  2824 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-01 23:30:54.020  2824  2824 I AndroidRuntime: Leaving lock profiling enabled
+01-01 23:30:54.020  2824  2824 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-01 23:30:54.214  2824  2824 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+01-01 23:30:55.628  2824  2824 D AndroidRuntime: Shutting down VM
+01-01 23:30:56.312  2843  2843 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-01 23:30:56.359  2843  2843 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+01-01 23:30:56.359  2843  2843 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-01 23:30:56.359  2843  2843 I AndroidRuntime: Using default boot image
+01-01 23:30:56.359  2843  2843 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-01 23:30:56.359  2843  2843 I AndroidRuntime: Leaving lock profiling enabled
+01-01 23:30:56.359  2843  2843 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-01 23:30:56.518  2843  2843 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-01 23:30:56.654   505   979 I ActivityTaskManager: START u0 {cmp=com.jwflix.mobile/.player.PlayerActivity} from uid 10130
+01-01 23:30:56.664  2843  2843 D AndroidRuntime: Shutting down VM
+01-01 23:30:56.974   505   979 W PendingIntentHolder: Unresolvable implicit intent is set, pi=PendingIntent{f829914: PendingIntentRecord{eb775bd com.jwflix.mobile broadcastIntent}}
+01-01 23:30:56.979   505   979 I MediaFocusControl: requestAudioFocus() from uid/pid 10130/2360 clientId=android.media.AudioManager@271d6eandroidx.media3.exoplayer.AudioFocusManager$AudioFocusListener@cb33c0f callingPack=com.jwflix.mobile req=1 flags=0x0 sdk=35
+01-01 23:30:56.984   698   698 D AvrcpMediaPlayerList: onActiveSessionsChanged: controller: com.jwflix.mobile
+01-01 23:30:56.984   698   698 I AvrcpMediaPlayerList: Adding wrapped media player: com.jwflix.mobile at key: 1
+01-01 23:30:57.051   285   476 E android.hardware.audio.service.ranchu: device/generic/goldfish/audio/primary_device.cpp:getParameters:234 failure: Result::NOT_SUPPORTED
+01-01 23:30:57.282   505   543 I ActivityTaskManager: Displayed com.jwflix.mobile/.player.PlayerActivity: +627ms
+01-01 23:30:57.284  2360  2865 E ACodec  : [OMX.android.goldfish.h264.decoder] setPortMode on output to DynamicANWBuffer failed w/ err -1010
+01-01 23:30:57.284   442   442 E OMXNodeInstance: getParameter(0xe9b00550:android.goldfish.h264.decoder, ??(0x6f600011)) ERROR: UnsupportedIndex(0x8000101a)
+01-01 23:30:57.284   442   442 E OMXNodeInstance: setConfig(0xe9b00550:android.goldfish.h264.decoder, ConfigPriority(0x6f800002)) ERROR: UnsupportedIndex(0x8000101a)
+01-01 23:30:57.284   442   442 E OMXNodeInstance: getConfig(0xe9b00550:android.goldfish.h264.decoder, ConfigAndroidVendorExtension(0x6f100004)) ERROR: UnsupportedIndex(0x8000101a)
+01-01 23:30:57.285   442   442 E OMXNodeInstance: getConfig(0xe9b00550:android.goldfish.h264.decoder, ??(0x7f000003)) ERROR: UnsupportedSetting(0x80001019)
+01-01 23:30:57.877  2360  2869 E FMQ     : grantorIdx must be less than 3
+01-01 23:30:57.877  2360  2869 E FMQ     : grantorIdx must be less than 3
+01-01 23:30:57.878   446   503 E FMQ     : grantorIdx must be less than 3
+01-01 23:30:57.878   446   503 E FMQ     : grantorIdx must be less than 3
+01-01 23:30:57.879  2360  2869 E ion     : ioctl c0044901 failed with code -1: Inappropriate ioctl for device
+01-01 23:30:57.879  2360  2869 E FMQ     : grantorIdx must be less than 3
+01-01 23:30:57.879   446   503 E FMQ     : grantorIdx must be less than 3
+01-01 23:30:57.906   446  2873 E FMQ     : grantorIdx must be less than 3
+01-01 23:30:57.906  2360  2866 E FMQ     : grantorIdx must be less than 3
+01-01 23:30:57.993  2360  2372 I m.jwflix.mobil: Background concurrent copying GC freed 134278(5480KB) AllocSpace objects, 12(288KB) LOS objects, 49% free, 9293KB/18MB, paused 1.414ms total 983.438ms
+01-01 23:30:58.202   442   796 E OMXNodeInstance: getConfig(0xe9b00550:android.goldfish.h264.decoder, ??(0x7f000003)) ERROR: UnsupportedSetting(0x80001019)
+01-01 23:30:58.348   505   505 D MediaSessionService: Media button session is changed to com.jwflix.mobile/androidx.media3.session.id. (userId=0)
+01-01 23:30:58.349   698   698 I AvrcpMediaPlayerList: onMediaKeyEventSessionChanged: token=com.jwflix.mobile
+01-01 23:30:58.350   698   698 D AvrcpMediaPlayerList: setActivePlayer(): setting player to com.jwflix.mobile
+01-01 23:30:58.351   698   698 D AvrcpMediaPlayerList: onActiveSessionsChanged: controller: com.jwflix.mobile
+01-01 23:30:58.351   698   698 D AvrcpMediaPlayerList: Already have a controller for the player: com.jwflix.mobile, updating instead
+01-01 23:30:58.510   698   698 V AvrcpMediaPlayerWrapper: onPlaybackStateChanged(): com.jwflix.mobile : PlaybackState {state=3, position=0, buffered position=65921, speed=1.0, updated=152843, actions=7339999, custom actions=[], active item id=0, error=null}
+01-01 23:30:58.510   698   698 V AvrcpMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for com.jwflix.mobile
+01-01 23:30:58.510   698   698 V AvrcpMediaPlayerWrapper: onPlaybackStateChanged(): com.jwflix.mobile : PlaybackState {state=3, position=0, buffered position=65921, speed=1.0, updated=152844, actions=7339999, custom actions=[], active item id=0, error=null}
+01-01 23:30:58.510   698   698 W AvrcpMediaPlayerWrapper: onPlaybackStateChanged(): com.jwflix.mobile tried to update with no new data
+01-01 23:30:59.756   505  1413 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+01-01 23:31:01.548   698   698 V AvrcpMediaPlayerWrapper: onPlaybackStateChanged(): com.jwflix.mobile : PlaybackState {state=3, position=2866, buffered position=65921, speed=1.0, updated=155847, actions=7339999, custom actions=[], active item id=0, error=null}
+01-01 23:31:01.624   698   698 V AvrcpMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for com.jwflix.mobile
+01-01 23:31:04.523   698   698 V AvrcpMediaPlayerWrapper: onPlaybackStateChanged(): com.jwflix.mobile : PlaybackState {state=3, position=5924, buffered position=65921, speed=1.0, updated=158850, actions=7339999, custom actions=[], active item id=0, error=null}
+01-01 23:31:04.524   698   698 V AvrcpMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for com.jwflix.mobile
+01-01 23:31:07.219  2879  2879 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-01 23:31:07.245  2879  2879 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+01-01 23:31:07.246  2879  2879 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-01 23:31:07.246  2879  2879 I AndroidRuntime: Using default boot image
+01-01 23:31:07.246  2879  2879 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-01 23:31:07.246  2879  2879 I AndroidRuntime: Leaving lock profiling enabled
+01-01 23:31:07.246  2879  2879 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-01 23:31:07.452  2879  2879 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-01 23:31:07.536  2879  2879 D AndroidRuntime: Shutting down VM
+01-01 23:31:07.551   698   698 V AvrcpMediaPlayerWrapper: onPlaybackStateChanged(): com.jwflix.mobile : PlaybackState {state=3, position=8911, buffered position=65921, speed=1.0, updated=161872, actions=7339999, custom actions=[], active item id=0, error=null}
+01-01 23:31:07.551   698   698 V AvrcpMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for com.jwflix.mobile
+01-01 23:31:08.928  2360  2895 E EGL_emulation: eglQueryContext 32c0  EGL_BAD_ATTRIBUTE
+01-01 23:31:08.928  2360  2895 E EGL_emulation: tid 2895: eglQueryContext(2019): error 0x3004 (EGL_BAD_ATTRIBUTE)
+01-01 23:31:08.952   698   698 V AvrcpMediaPlayerWrapper: onPlaybackStateChanged(): com.jwflix.mobile : PlaybackState {state=2, position=10216, buffered position=65921, speed=0.0, updated=163278, actions=7339999, custom actions=[], active item id=0, error=null}
+01-01 23:31:08.960   698   698 V AvrcpMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for com.jwflix.mobile
+01-01 23:31:08.961   698   698 V AvrcpMediaPlayerWrapper: onPlaybackStateChanged(): com.jwflix.mobile : PlaybackState {state=2, position=10216, buffered position=65921, speed=0.0, updated=163286, actions=7339999, custom actions=[], active item id=0, error=null}
+01-01 23:31:08.961   698   698 W AvrcpMediaPlayerWrapper: onPlaybackStateChanged(): com.jwflix.mobile tried to update with no new data
+01-01 23:31:08.987   698   698 W AvrcpMediaPlayerWrapper: The session was destroyed com.jwflix.mobile
+01-01 23:31:08.987   698   698 D AvrcpMediaPlayerList: sessionUpdatedCallback(): packageName: com.jwflix.mobile
+01-01 23:31:08.987   698   698 D AvrcpMediaPlayerList: Removing media player com.jwflix.mobile
+01-01 23:31:08.987   698   698 D AvrcpMediaPlayerList: com.jwflix.mobile doesn't have a browse service. Recycle player ID.
+01-01 23:31:09.063  2360  2869 I chatty  : uid=10130(com.jwflix.mobile) identical 2 lines
+01-01 23:31:09.145   333   333 E Layer   : [Surface(name=46f7df0 StatusBar)/@0x8da736e - animation-leash#1] No local sync point found
+01-01 23:31:09.145   333   333 E Layer   : [Surface(name=475639f NavigationBar0)/@0x942da0f - animation-leash#0] No local sync point found
+01-01 23:31:12.115   505  1413 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+01-01 23:31:14.180  2902  2902 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-01 23:31:14.191  2902  2902 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+01-01 23:31:14.191  2902  2902 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-01 23:31:14.191  2902  2902 I AndroidRuntime: Using default boot image
+01-01 23:31:14.191  2902  2902 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-01 23:31:14.191  2902  2902 I AndroidRuntime: Leaving lock profiling enabled
+01-01 23:31:14.191  2902  2902 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-01 23:31:14.337  2902  2902 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-01 23:31:14.603  2902  2902 D AndroidRuntime: Shutting down VM
+01-01 23:31:16.691  2917  2917 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-01 23:31:16.706  2917  2917 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+01-01 23:31:16.706  2917  2917 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-01 23:31:16.707  2917  2917 I AndroidRuntime: Using default boot image
+01-01 23:31:16.707  2917  2917 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-01 23:31:16.707  2917  2917 I AndroidRuntime: Leaving lock profiling enabled
+01-01 23:31:16.707  2917  2917 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-01 23:31:16.861  2917  2917 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+01-01 23:31:23.658  2917  2917 D AndroidRuntime: Shutting down VM
+01-01 23:31:24.304  2936  2936 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-01 23:31:24.315  2936  2936 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+01-01 23:31:24.315  2936  2936 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-01 23:31:24.315  2936  2936 I AndroidRuntime: Using default boot image
+01-01 23:31:24.315  2936  2936 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-01 23:31:24.315  2936  2936 I AndroidRuntime: Leaving lock profiling enabled
+01-01 23:31:24.315  2936  2936 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-01 23:31:24.370  2936  2936 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-01 23:31:24.818  2936  2936 D AndroidRuntime: Shutting down VM
+01-01 23:31:30.715  2955  2955 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-01 23:31:30.732  2955  2955 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+01-01 23:31:30.732  2955  2955 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-01 23:31:30.732  2955  2955 I AndroidRuntime: Using default boot image
+01-01 23:31:30.732  2955  2955 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-01 23:31:30.732  2955  2955 I AndroidRuntime: Leaving lock profiling enabled
+01-01 23:31:30.732  2955  2955 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-01 23:31:30.919  2955  2955 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+01-01 23:31:35.089  2955  2955 D AndroidRuntime: Shutting down VM
+01-01 23:31:35.728  2973  2973 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-01 23:31:35.747  2973  2973 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+01-01 23:31:35.747  2973  2973 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-01 23:31:35.747  2973  2973 I AndroidRuntime: Using default boot image
+01-01 23:31:35.747  2973  2973 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-01 23:31:35.747  2973  2973 I AndroidRuntime: Leaving lock profiling enabled
+01-01 23:31:35.747  2973  2973 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-01 23:31:35.811  2973  2973 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-01 23:31:36.022  2973  2973 D AndroidRuntime: Shutting down VM
+01-01 23:31:39.587   469   469 E netmgr  : qemu_pipe_open_ns:62: Could not connect to the 'pipe:qemud:network' service: Invalid argument
+01-01 23:31:39.587   469   469 E netmgr  : Failed to open QEMU pipe 'qemud:network': Invalid argument
+01-01 23:31:39.627   487   487 E wifi_forwarder: qemu_pipe_open_ns:62: Could not connect to the 'pipe:qemud:wififorward' service: Invalid argument
+01-01 23:31:39.627   487   487 E wifi_forwarder: RemoteConnection failed to initialize: RemoteConnection failed to open pipe
+01-01 23:31:43.734  2993  2993 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-01 23:31:43.747  2993  2993 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+01-01 23:31:43.747  2993  2993 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-01 23:31:43.747  2993  2993 I AndroidRuntime: Using default boot image
+01-01 23:31:43.747  2993  2993 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-01 23:31:43.747  2993  2993 I AndroidRuntime: Leaving lock profiling enabled
+01-01 23:31:43.748  2993  2993 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-01 23:31:43.925  2993  2993 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-01 23:31:44.022  2993  2993 D AndroidRuntime: Shutting down VM
+01-01 23:31:46.283  3008  3008 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-01 23:31:46.292  3008  3008 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+01-01 23:31:46.293  3008  3008 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-01 23:31:46.293  3008  3008 I AndroidRuntime: Using default boot image
+01-01 23:31:46.293  3008  3008 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-01 23:31:46.293  3008  3008 I AndroidRuntime: Leaving lock profiling enabled
+01-01 23:31:46.293  3008  3008 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-01 23:31:46.396  3008  3008 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+01-01 23:31:50.397  3008  3008 D AndroidRuntime: Shutting down VM
+01-01 23:31:51.319  3026  3026 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-01 23:31:51.334  3026  3026 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+01-01 23:31:51.335  3026  3026 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-01 23:31:51.335  3026  3026 I AndroidRuntime: Using default boot image
+01-01 23:31:51.335  3026  3026 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-01 23:31:51.335  3026  3026 I AndroidRuntime: Leaving lock profiling enabled
+01-01 23:31:51.335  3026  3026 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-01 23:31:51.476  3026  3026 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-01 23:31:51.613  3026  3026 D AndroidRuntime: Shutting down VM
+01-01 23:31:58.905  3047  3047 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-01 23:31:58.921  3047  3047 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+01-01 23:31:58.921  3047  3047 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-01 23:31:58.921  3047  3047 I AndroidRuntime: Using default boot image
+01-01 23:31:58.921  3047  3047 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-01 23:31:58.921  3047  3047 I AndroidRuntime: Leaving lock profiling enabled
+01-01 23:31:58.921  3047  3047 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-01 23:31:59.222  3047  3047 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+01-01 23:32:03.785  3047  3047 D AndroidRuntime: Shutting down VM
+01-01 23:32:04.093  2360  2372 I m.jwflix.mobil: Background young concurrent copying GC freed 153402(5683KB) AllocSpace objects, 34(680KB) LOS objects, 34% free, 11MB/18MB, paused 14us total 216.096ms
+01-01 23:32:04.759  3065  3065 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-01 23:32:04.833  3065  3065 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+01-01 23:32:04.833  3065  3065 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-01 23:32:04.833  3065  3065 I AndroidRuntime: Using default boot image
+01-01 23:32:04.834  3065  3065 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-01 23:32:04.834  3065  3065 I AndroidRuntime: Leaving lock profiling enabled
+01-01 23:32:04.834  3065  3065 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-01 23:32:04.933  3065  3065 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-01 23:32:05.035   505  1128 I ActivityTaskManager: START u0 {cmp=com.jwflix.mobile/.player.PlayerActivity} from uid 10130
+01-01 23:32:05.104  3065  3065 D AndroidRuntime: Shutting down VM
+01-01 23:32:05.425   505  1152 D MediaSessionService: Media button session is changed to com.jwflix.mobile/androidx.media3.session.id. (userId=0)
+01-01 23:32:05.425   505  1152 W PendingIntentHolder: Unresolvable implicit intent is set, pi=PendingIntent{d2f4afd: PendingIntentRecord{2aa33f2 com.jwflix.mobile broadcastIntent}}
+01-01 23:32:05.436   505  1152 I MediaFocusControl: requestAudioFocus() from uid/pid 10130/2360 clientId=android.media.AudioManager@271d6eandroidx.media3.exoplayer.AudioFocusManager$AudioFocusListener@d6c7107 callingPack=com.jwflix.mobile req=1 flags=0x0 sdk=35
+01-01 23:32:05.442   698   698 I AvrcpMediaPlayerList: Adding wrapped media player: com.jwflix.mobile at key: 1
+01-01 23:32:05.442   698   698 I AvrcpMediaPlayerList: onMediaKeyEventSessionChanged: token=com.jwflix.mobile
+01-01 23:32:05.442   698   698 D AvrcpMediaPlayerList: setActivePlayer(): setting player to com.jwflix.mobile
+01-01 23:32:05.442   698   698 D AvrcpMediaPlayerList: onActiveSessionsChanged: controller: com.jwflix.mobile
+01-01 23:32:05.442   698   698 D AvrcpMediaPlayerList: Already have a controller for the player: com.jwflix.mobile, updating instead
+01-01 23:32:05.473   285   476 E android.hardware.audio.service.ranchu: device/generic/goldfish/audio/primary_device.cpp:getParameters:234 failure: Result::NOT_SUPPORTED
+01-01 23:32:05.500  2360  3089 E EGL_emulation: eglQueryContext 32c0  EGL_BAD_ATTRIBUTE
+01-01 23:32:05.500  2360  3089 E EGL_emulation: tid 3089: eglQueryContext(2019): error 0x3004 (EGL_BAD_ATTRIBUTE)
+01-01 23:32:05.518  2360  3091 E ACodec  : [OMX.android.goldfish.h264.decoder] setPortMode on output to DynamicANWBuffer failed w/ err -1010
+01-01 23:32:05.518   442   442 E OMXNodeInstance: getParameter(0xe9b00390:android.goldfish.h264.decoder, ??(0x6f600011)) ERROR: UnsupportedIndex(0x8000101a)
+01-01 23:32:05.519   442   442 E OMXNodeInstance: setConfig(0xe9b00390:android.goldfish.h264.decoder, ConfigPriority(0x6f800002)) ERROR: UnsupportedIndex(0x8000101a)
+01-01 23:32:05.519   442   442 E OMXNodeInstance: getConfig(0xe9b00390:android.goldfish.h264.decoder, ConfigAndroidVendorExtension(0x6f100004)) ERROR: UnsupportedIndex(0x8000101a)
+01-01 23:32:05.519   442   442 E OMXNodeInstance: getConfig(0xe9b00390:android.goldfish.h264.decoder, ??(0x7f000003)) ERROR: UnsupportedSetting(0x80001019)
+01-01 23:32:05.684   505   543 I ActivityTaskManager: Displayed com.jwflix.mobile/.player.PlayerActivity: +571ms
+01-01 23:32:05.899   698   698 V AvrcpMediaPlayerWrapper: onQueueChanged(): com.jwflix.mobile
+01-01 23:32:05.904   698   698 W AvrcpMediaPlayerWrapper: onQueueChanged(): com.jwflix.mobile tried to update with no new data
+01-01 23:32:05.904   698   698 V AvrcpMediaPlayerWrapper: onPlaybackStateChanged(): com.jwflix.mobile : PlaybackState {state=6, position=6000, buffered position=6000, speed=0.0, updated=220233, actions=7340031, custom actions=[], active item id=0, error=null}
+01-01 23:32:05.905   698   698 V AvrcpMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for com.jwflix.mobile
+01-01 23:32:06.041  2360  3094 E FMQ     : grantorIdx must be less than 3
+01-01 23:32:06.041  2360  3094 E FMQ     : grantorIdx must be less than 3
+01-01 23:32:06.052   446   985 E FMQ     : grantorIdx must be less than 3
+01-01 23:32:06.052   446   985 E FMQ     : grantorIdx must be less than 3
+01-01 23:32:06.152  2360  3094 E FMQ     : grantorIdx must be less than 3
+01-01 23:32:06.152   446   503 E FMQ     : grantorIdx must be less than 3
+01-01 23:32:06.279   446  3095 E FMQ     : grantorIdx must be less than 3
+01-01 23:32:06.279  2360  2866 E FMQ     : grantorIdx must be less than 3
+01-01 23:32:06.346   333   333 E Layer   : [Surface(name=475639f NavigationBar0)/@0x942da0f - animation-leash#1] No local sync point found
+01-01 23:32:06.757   333   333 E Layer   : [Surface(name=475639f NavigationBar0)/@0x942da0f - animation-leash#1] No local sync point found
+01-01 23:32:06.968   442   481 E OMXNodeInstance: getConfig(0xe9b00390:android.goldfish.h264.decoder, ??(0x7f000003)) ERROR: UnsupportedSetting(0x80001019)
+01-01 23:32:07.055   698   698 V AvrcpMediaPlayerWrapper: onPlaybackStateChanged(): com.jwflix.mobile : PlaybackState {state=3, position=6000, buffered position=8041, speed=1.0, updated=221385, actions=7340031, custom actions=[], active item id=0, error=null}
+01-01 23:32:07.060   698   698 V AvrcpMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for com.jwflix.mobile
+01-01 23:32:07.060   698   698 V AvrcpMediaPlayerWrapper: onPlaybackStateChanged(): com.jwflix.mobile : PlaybackState {state=3, position=6000, buffered position=8041, speed=1.0, updated=221385, actions=7340031, custom actions=[], active item id=0, error=null}
+01-01 23:32:07.060   698   698 W AvrcpMediaPlayerWrapper: onPlaybackStateChanged(): com.jwflix.mobile tried to update with no new data
+01-01 23:32:08.090   505  1413 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+01-01 23:32:08.097   698   698 V AvrcpMediaPlayerWrapper: onQueueChanged(): com.jwflix.mobile
+01-01 23:32:08.097   698   698 W AvrcpMediaPlayerWrapper: onQueueChanged(): com.jwflix.mobile tried to update with no new data
+01-01 23:32:09.522   698   698 V AvrcpMediaPlayerWrapper: onQueueChanged(): com.jwflix.mobile
+01-01 23:32:09.522   698   698 W AvrcpMediaPlayerWrapper: onQueueChanged(): com.jwflix.mobile tried to update with no new data
+01-01 23:32:10.163   698   698 V AvrcpMediaPlayerWrapper: onPlaybackStateChanged(): com.jwflix.mobile : PlaybackState {state=3, position=3780, buffered position=12041, speed=1.0, updated=224496, actions=7340031, custom actions=[], active item id=0, error=null}
+01-01 23:32:10.179   698   698 V AvrcpMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for com.jwflix.mobile
+01-01 23:32:11.516   698   698 V AvrcpMediaPlayerWrapper: onQueueChanged(): com.jwflix.mobile
+01-01 23:32:11.516   698   698 W AvrcpMediaPlayerWrapper: onQueueChanged(): com.jwflix.mobile tried to update with no new data
+01-01 23:32:13.164   698   698 V AvrcpMediaPlayerWrapper: onPlaybackStateChanged(): com.jwflix.mobile : PlaybackState {state=3, position=4391, buffered position=12041, speed=1.0, updated=227498, actions=7340031, custom actions=[], active item id=0, error=null}
+01-01 23:32:13.165   698   698 V AvrcpMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for com.jwflix.mobile
+01-01 23:32:13.418   698   698 V AvrcpMediaPlayerWrapper: onQueueChanged(): com.jwflix.mobile
+01-01 23:32:13.418   698   698 W AvrcpMediaPlayerWrapper: onQueueChanged(): com.jwflix.mobile tried to update with no new data
+01-01 23:32:15.206  3104  3104 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-01 23:32:15.232  3104  3104 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+01-01 23:32:15.232  3104  3104 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-01 23:32:15.232  3104  3104 I AndroidRuntime: Using default boot image
+01-01 23:32:15.232  3104  3104 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-01 23:32:15.232  3104  3104 I AndroidRuntime: Leaving lock profiling enabled
+01-01 23:32:15.233  3104  3104 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-01 23:32:15.380  3104  3104 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-01 23:32:15.386  3104  3104 D AndroidRuntime: Shutting down VM
+01-01 23:32:15.446   698   698 V AvrcpMediaPlayerWrapper: onQueueChanged(): com.jwflix.mobile
+01-01 23:32:15.446   698   698 W AvrcpMediaPlayerWrapper: onQueueChanged(): com.jwflix.mobile tried to update with no new data
+01-01 23:32:16.283   698   698 V AvrcpMediaPlayerWrapper: onPlaybackStateChanged(): com.jwflix.mobile : PlaybackState {state=3, position=3224, buffered position=12041, speed=1.0, updated=230563, actions=7340031, custom actions=[], active item id=0, error=null}
+01-01 23:32:16.284   698   698 V AvrcpMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for com.jwflix.mobile
+01-01 23:32:17.390  3120  3120 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-01 23:32:17.396  3120  3120 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+01-01 23:32:17.396  3120  3120 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-01 23:32:17.396  3120  3120 I AndroidRuntime: Using default boot image
+01-01 23:32:17.396  3120  3120 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-01 23:32:17.396  3120  3120 I AndroidRuntime: Leaving lock profiling enabled
+01-01 23:32:17.397  3120  3120 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-01 23:32:17.563  3120  3120 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+01-01 23:32:18.112   698   698 V AvrcpMediaPlayerWrapper: onQueueChanged(): com.jwflix.mobile
+01-01 23:32:18.113   698   698 W AvrcpMediaPlayerWrapper: onQueueChanged(): com.jwflix.mobile tried to update with no new data
+01-01 23:32:19.084  3120  3120 E AccessibilityInteractionClient: Duplicate node.
+01-01 23:32:19.192  3120  3120 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@1dc1f; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(262, 578 - 344, 635); packageName: com.jwflix.mobile; className: android.widget.TextView; text: 10 s; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null]
+01-01 23:32:19.192  3120  3120 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@1dc7c; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(1936, 578 - 2018, 635); packageName: com.jwflix.mobile; className: android.widget.TextView; text: 10 s; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null]
+01-01 23:32:19.384  3120  3120 D AndroidRuntime: Shutting down VM
+01-01 23:32:19.444   698   698 V AvrcpMediaPlayerWrapper: onPlaybackStateChanged(): com.jwflix.mobile : PlaybackState {state=3, position=3350, buffered position=12064, speed=1.0, updated=233733, actions=7340031, custom actions=[], active item id=0, error=null}
+01-01 23:32:19.444   698   698 W AvrcpMediaPlayerWrapper: onPlaybackStateChanged(): com.jwflix.mobile tried to update with no new data
+01-01 23:32:20.208  3138  3138 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-01 23:32:20.248  3138  3138 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+01-01 23:32:20.250  3138  3138 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-01 23:32:20.250  3138  3138 I AndroidRuntime: Using default boot image
+01-01 23:32:20.250  3138  3138 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-01 23:32:20.250  3138  3138 I AndroidRuntime: Leaving lock profiling enabled
+01-01 23:32:20.251  3138  3138 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-01 23:32:20.384   698   698 V AvrcpMediaPlayerWrapper: onQueueChanged(): com.jwflix.mobile
+01-01 23:32:20.385   698   698 W AvrcpMediaPlayerWrapper: onQueueChanged(): com.jwflix.mobile tried to update with no new data
+01-01 23:32:20.480  3138  3138 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-01 23:32:20.488  3138  3138 D AndroidRuntime: Shutting down VM
+01-01 23:32:22.368   698   698 V AvrcpMediaPlayerWrapper: onQueueChanged(): com.jwflix.mobile
+01-01 23:32:22.368   698   698 W AvrcpMediaPlayerWrapper: onQueueChanged(): com.jwflix.mobile tried to update with no new data
+01-01 23:32:22.519   698   698 V AvrcpMediaPlayerWrapper: onPlaybackStateChanged(): com.jwflix.mobile : PlaybackState {state=3, position=1695, buffered position=12064, speed=1.0, updated=236849, actions=7340031, custom actions=[], active item id=0, error=null}
+01-01 23:32:22.519   698   698 V AvrcpMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for com.jwflix.mobile
+01-01 23:32:24.304   698   698 V AvrcpMediaPlayerWrapper: onQueueChanged(): com.jwflix.mobile
+01-01 23:32:24.304   698   698 W AvrcpMediaPlayerWrapper: onQueueChanged(): com.jwflix.mobile tried to update with no new data
+01-01 23:32:25.537   698   698 V AvrcpMediaPlayerWrapper: onPlaybackStateChanged(): com.jwflix.mobile : PlaybackState {state=3, position=1529, buffered position=12064, speed=1.0, updated=239853, actions=7340031, custom actions=[], active item id=0, error=null}
+01-01 23:32:25.537   698   698 W AvrcpMediaPlayerWrapper: onPlaybackStateChanged(): com.jwflix.mobile tried to update with no new data
+01-01 23:32:25.697  3158  3158 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-01 23:32:25.702  3158  3158 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+01-01 23:32:25.702  3158  3158 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-01 23:32:25.702  3158  3158 I AndroidRuntime: Using default boot image
+01-01 23:32:25.702  3158  3158 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-01 23:32:25.702  3158  3158 I AndroidRuntime: Leaving lock profiling enabled
+01-01 23:32:25.702  3158  3158 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-01 23:32:25.785  3158  3158 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-01 23:32:25.846  3158  3158 D AndroidRuntime: Shutting down VM
+01-01 23:32:26.653   698   698 V AvrcpMediaPlayerWrapper: onQueueChanged(): com.jwflix.mobile
+01-01 23:32:26.653   698   698 W AvrcpMediaPlayerWrapper: onQueueChanged(): com.jwflix.mobile tried to update with no new data
+01-01 23:32:26.758   333   333 E Layer   : [Surface(name=475639f NavigationBar0)/@0x942da0f - animation-leash#1] No local sync point found
+01-01 23:32:26.758   333   333 E Layer   : [Surface(name=46f7df0 StatusBar)/@0x8da736e - animation-leash#0] No local sync point found
+01-01 23:32:26.825   333   333 E Layer   : [Surface(name=475639f NavigationBar0)/@0x942da0f - animation-leash#1] No local sync point found
+01-01 23:32:26.825   333   333 E Layer   : [Surface(name=46f7df0 StatusBar)/@0x8da736e - animation-leash#0] No local sync point found
+01-01 23:32:26.967   333   333 E Layer   : [Surface(name=475639f NavigationBar0)/@0x942da0f - animation-leash#1] No local sync point found
+01-01 23:32:26.967   333   333 E Layer   : [Surface(name=46f7df0 StatusBar)/@0x8da736e - animation-leash#0] No local sync point found
+01-01 23:32:27.066   698   698 V AvrcpMediaPlayerWrapper: onPlaybackStateChanged(): com.jwflix.mobile : PlaybackState {state=2, position=621, buffered position=12064, speed=0.0, updated=241400, actions=7340031, custom actions=[], active item id=0, error=null}
+01-01 23:32:27.070   698   698 V AvrcpMediaPlayerWrapper: onPlaybackStateChanged(): com.jwflix.mobile tried to update with no queue
+01-01 23:32:27.091   698   698 W AvrcpMediaPlayerWrapper: The session was destroyed com.jwflix.mobile
+01-01 23:32:27.091   698   698 D AvrcpMediaPlayerList: sessionUpdatedCallback(): packageName: com.jwflix.mobile
+01-01 23:32:27.091   698   698 D AvrcpMediaPlayerList: Removing media player com.jwflix.mobile
+01-01 23:32:27.091   698   698 D AvrcpMediaPlayerList: com.jwflix.mobile doesn't have a browse service. Recycle player ID.
+01-01 23:32:27.099  2360  3094 I chatty  : uid=10130(com.jwflix.mobile) identical 2 lines
+01-01 23:32:27.174   333   333 E Layer   : [Surface(name=475639f NavigationBar0)/@0x942da0f - animation-leash#1] No local sync point found
+01-01 23:32:27.174   333   333 E Layer   : [Surface(name=46f7df0 StatusBar)/@0x8da736e - animation-leash#0] No local sync point found
+01-01 23:32:28.225  3173  3173 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-01 23:32:28.236  3173  3173 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+01-01 23:32:28.236  3173  3173 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-01 23:32:28.236  3173  3173 I AndroidRuntime: Using default boot image
+01-01 23:32:28.237  3173  3173 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-01 23:32:28.237  3173  3173 I AndroidRuntime: Leaving lock profiling enabled
+01-01 23:32:28.237  3173  3173 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-01 23:32:28.360  3173  3173 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-01 23:32:28.571  3173  3173 D AndroidRuntime: Shutting down VM
+01-01 23:32:28.905  2360  2372 I m.jwflix.mobil: Background concurrent copying GC freed 162527(6555KB) AllocSpace objects, 56(2140KB) LOS objects, 49% free, 11MB/22MB, paused 76us total 151.933ms
+01-01 23:32:30.221   505  1413 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+01-01 23:32:30.638  3189  3189 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-01 23:32:30.643  3189  3189 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+01-01 23:32:30.643  3189  3189 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-01 23:32:30.643  3189  3189 I AndroidRuntime: Using default boot image
+01-01 23:32:30.643  3189  3189 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-01 23:32:30.643  3189  3189 I AndroidRuntime: Leaving lock profiling enabled
+01-01 23:32:30.643  3189  3189 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-01 23:32:30.726  3189  3189 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+01-01 23:32:33.464  3189  3189 D AndroidRuntime: Shutting down VM
+01-01 23:32:34.450  3207  3207 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-01 23:32:34.478  3207  3207 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+01-01 23:32:34.478  3207  3207 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-01 23:32:34.478  3207  3207 I AndroidRuntime: Using default boot image
+01-01 23:32:34.478  3207  3207 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-01 23:32:34.478  3207  3207 I AndroidRuntime: Leaving lock profiling enabled
+01-01 23:32:34.478  3207  3207 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-01 23:32:34.566  3207  3207 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-01 23:32:34.631  3207  3207 D AndroidRuntime: Shutting down VM
+01-01 23:32:36.375  3222  3222 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-01 23:32:36.393  3222  3222 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+01-01 23:32:36.393  3222  3222 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-01 23:32:36.393  3222  3222 I AndroidRuntime: Using default boot image
+01-01 23:32:36.393  3222  3222 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-01 23:32:36.393  3222  3222 I AndroidRuntime: Leaving lock profiling enabled
+01-01 23:32:36.394  3222  3222 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-01 23:32:36.526  3222  3222 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+01-01 23:32:37.936  3222  3222 D AndroidRuntime: Shutting down VM
+01-01 23:32:38.892  3240  3240 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-01 23:32:38.903  3240  3240 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+01-01 23:32:38.903  3240  3240 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-01 23:32:38.903  3240  3240 I AndroidRuntime: Using default boot image
+01-01 23:32:38.903  3240  3240 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-01 23:32:38.903  3240  3240 I AndroidRuntime: Leaving lock profiling enabled
+01-01 23:32:38.903  3240  3240 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-01 23:32:38.968  3240  3240 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-01 23:32:39.218  3240  3240 D AndroidRuntime: Shutting down VM
+01-01 23:32:39.647   469   469 E netmgr  : qemu_pipe_open_ns:62: Could not connect to the 'pipe:qemud:network' service: Invalid argument
+01-01 23:32:39.647   469   469 E netmgr  : Failed to open QEMU pipe 'qemud:network': Invalid argument
+01-01 23:32:39.736   487   487 E wifi_forwarder: qemu_pipe_open_ns:62: Could not connect to the 'pipe:qemud:wififorward' service: Invalid argument
+01-01 23:32:39.736   487   487 E wifi_forwarder: RemoteConnection failed to initialize: RemoteConnection failed to open pipe
+01-01 23:32:40.875  3256  3256 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-01 23:32:40.888  3256  3256 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+01-01 23:32:40.888  3256  3256 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-01 23:32:40.888  3256  3256 I AndroidRuntime: Using default boot image
+01-01 23:32:40.888  3256  3256 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-01 23:32:40.888  3256  3256 I AndroidRuntime: Leaving lock profiling enabled
+01-01 23:32:40.888  3256  3256 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-01 23:32:40.998  3256  3256 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-01 23:32:41.627  3256  3256 D AndroidRuntime: Shutting down VM
+01-01 23:32:48.644  3272  3272 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-01 23:32:48.661  3272  3272 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+01-01 23:32:48.662  3272  3272 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-01 23:32:48.662  3272  3272 I AndroidRuntime: Using default boot image
+01-01 23:32:48.670  3272  3272 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-01 23:32:48.670  3272  3272 I AndroidRuntime: Leaving lock profiling enabled
+01-01 23:32:48.670  3272  3272 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-01 23:32:48.764  3272  3272 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-01 23:32:49.046  3272  3272 D AndroidRuntime: Shutting down VM
+01-01 23:32:51.546  3287  3287 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-01 23:32:51.557  3287  3287 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+01-01 23:32:51.557  3287  3287 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-01 23:32:51.557  3287  3287 I AndroidRuntime: Using default boot image
+01-01 23:32:51.557  3287  3287 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-01 23:32:51.557  3287  3287 I AndroidRuntime: Leaving lock profiling enabled
+01-01 23:32:51.557  3287  3287 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-01 23:32:51.647  3287  3287 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+01-01 23:32:53.125  3287  3287 D AndroidRuntime: Shutting down VM
+01-01 23:32:53.934  3306  3306 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-01 23:32:53.957  3306  3306 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+01-01 23:32:53.957  3306  3306 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-01 23:32:53.957  3306  3306 I AndroidRuntime: Using default boot image
+01-01 23:32:53.957  3306  3306 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-01 23:32:53.957  3306  3306 I AndroidRuntime: Leaving lock profiling enabled
+01-01 23:32:53.957  3306  3306 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-01 23:32:54.026  3306  3306 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-01 23:32:54.060  3306  3306 D AndroidRuntime: Shutting down VM
+01-01 23:33:01.002  3326  3326 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-01 23:33:01.027  3326  3326 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+01-01 23:33:01.027  3326  3326 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-01 23:33:01.027  3326  3326 I AndroidRuntime: Using default boot image
+01-01 23:33:01.027  3326  3326 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-01 23:33:01.027  3326  3326 I AndroidRuntime: Leaving lock profiling enabled
+01-01 23:33:01.031  3326  3326 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-01 23:33:01.247  3326  3326 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+01-01 23:33:04.418  3326  3326 D AndroidRuntime: Shutting down VM
+01-01 23:33:05.196  3345  3345 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-01 23:33:05.214  3345  3345 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+01-01 23:33:05.214  3345  3345 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-01 23:33:05.214  3345  3345 I AndroidRuntime: Using default boot image
+01-01 23:33:05.214  3345  3345 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-01 23:33:05.214  3345  3345 I AndroidRuntime: Leaving lock profiling enabled
+01-01 23:33:05.218  3345  3345 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-01 23:33:05.364  3345  3345 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-01 23:33:05.530  3345  3345 D AndroidRuntime: Shutting down VM
+01-01 23:33:11.056  3364  3364 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-01 23:33:11.091  3364  3364 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+01-01 23:33:11.091  3364  3364 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-01 23:33:11.091  3364  3364 I AndroidRuntime: Using default boot image
+01-01 23:33:11.091  3364  3364 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-01 23:33:11.091  3364  3364 I AndroidRuntime: Leaving lock profiling enabled
+01-01 23:33:11.100  3364  3364 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-01 23:33:11.189  3364  3364 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+01-01 23:33:12.822  3364  3364 D AndroidRuntime: Shutting down VM
+01-01 23:33:13.396  3382  3382 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-01 23:33:13.406  3382  3382 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+01-01 23:33:13.406  3382  3382 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-01 23:33:13.406  3382  3382 I AndroidRuntime: Using default boot image
+01-01 23:33:13.406  3382  3382 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-01 23:33:13.406  3382  3382 I AndroidRuntime: Leaving lock profiling enabled
+01-01 23:33:13.406  3382  3382 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-01 23:33:13.459  3382  3382 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-01 23:33:13.641  3382  3382 D AndroidRuntime: Shutting down VM
+01-01 23:33:20.039  3402  3402 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-01 23:33:20.060  3402  3402 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+01-01 23:33:20.060  3402  3402 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-01 23:33:20.060  3402  3402 I AndroidRuntime: Using default boot image
+01-01 23:33:20.061  3402  3402 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-01 23:33:20.061  3402  3402 I AndroidRuntime: Leaving lock profiling enabled
+01-01 23:33:20.061  3402  3402 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-01 23:33:20.435  3402  3402 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+01-01 23:33:21.888  3402  3402 D AndroidRuntime: Shutting down VM
+01-01 23:33:22.496  3420  3420 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-01 23:33:22.519  3420  3420 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+01-01 23:33:22.519  3420  3420 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-01 23:33:22.519  3420  3420 I AndroidRuntime: Using default boot image
+01-01 23:33:22.519  3420  3420 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-01 23:33:22.519  3420  3420 I AndroidRuntime: Leaving lock profiling enabled
+01-01 23:33:22.520  3420  3420 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-01 23:33:22.742  3420  3420 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-01 23:33:22.897  3420  3420 D AndroidRuntime: Shutting down VM
+01-01 23:33:23.634  3436  3436 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-01 23:33:23.645  3436  3436 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+01-01 23:33:23.645  3436  3436 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-01 23:33:23.645  3436  3436 I AndroidRuntime: Using default boot image
+01-01 23:33:23.645  3436  3436 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-01 23:33:23.645  3436  3436 I AndroidRuntime: Leaving lock profiling enabled
+01-01 23:33:23.645  3436  3436 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-01 23:33:23.800  3436  3436 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+01-01 23:33:25.203  3436  3436 D AndroidRuntime: Shutting down VM
+01-01 23:33:26.045  3454  3454 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-01 23:33:26.054  3454  3454 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+01-01 23:33:26.054  3454  3454 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-01 23:33:26.054  3454  3454 I AndroidRuntime: Using default boot image
+01-01 23:33:26.054  3454  3454 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-01 23:33:26.054  3454  3454 I AndroidRuntime: Leaving lock profiling enabled
+01-01 23:33:26.054  3454  3454 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-01 23:33:26.199  3454  3454 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-01 23:33:26.337  3454  3454 D AndroidRuntime: Shutting down VM
+01-01 23:33:26.545  2360  2372 I m.jwflix.mobil: Background young concurrent copying GC freed 260679(9032KB) AllocSpace objects, 21(552KB) LOS objects, 39% free, 13MB/22MB, paused 25us total 128.007ms
