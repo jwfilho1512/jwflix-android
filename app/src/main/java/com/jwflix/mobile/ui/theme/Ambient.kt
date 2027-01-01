@@ -49,7 +49,7 @@ class AmbientState {
     internal var color by mutableStateOf<Color?>(null)
     private var owner: Any? = null
 
-    fun glow(source: Any, value: Color?) {
+    fun glow(source: Any, value: Color) {
         owner = source
         color = value
     }
@@ -70,7 +70,8 @@ val LocalAmbient = staticCompositionLocalOf { AmbientState() }
 fun AmbientGlow(color: Color?) {
     val ambient = LocalAmbient.current
     val source = remember { Any() }
-    LaunchedEffect(color) { ambient.glow(source, color) }
+    // Sem cor ainda (capa carregando) ou capa neutra: a luz de antes fica, em vez de piscar na cor do tema.
+    LaunchedEffect(color) { if (color != null) ambient.glow(source, color) }
     DisposableEffect(Unit) { onDispose { ambient.release(source) } }
 }
 
@@ -81,7 +82,8 @@ private const val NO_COLOR = 0
 @Composable
 fun rememberImageColor(url: String?): Color? {
     val context = LocalContext.current
-    var color by remember { mutableStateOf<Color?>(null) }
+    // A cor já conhecida entra no primeiro quadro, junto com a tela.
+    var color by remember { mutableStateOf(url?.let(knownColors::get)?.takeIf { it != NO_COLOR }?.let { Color(it) }) }
     LaunchedEffect(url) {
         if (url == null) {
             color = null
