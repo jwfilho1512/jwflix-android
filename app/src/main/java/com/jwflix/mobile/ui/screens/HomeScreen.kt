@@ -210,10 +210,10 @@ private class Shelves(live: Catalog?, movies: Catalog?, series: Catalog?) {
             val rest = catalogs[Kind.LIVE]?.items.orEmpty().take(ROW_SIZE)
             Shelf(row.id, "TV ao vivo", (recent + rest).distinctBy { it.key }.take(ROW_SIZE), Kind.LIVE)
         }
-        HomeRow.NEW_MOVIES -> Shelf(row.id, "Filmes que acabaram de chegar", newest(Kind.MOVIE), Kind.MOVIE)
-        HomeRow.NEW_SERIES -> Shelf(row.id, "Séries atualizadas", newest(Kind.SERIES), Kind.SERIES)
-        HomeRow.TOP_MOVIES -> Shelf(row.id, "Filmes mais bem avaliados", best(Kind.MOVIE), Kind.MOVIE)
-        HomeRow.TOP_SERIES -> Shelf(row.id, "Séries mais bem avaliadas", best(Kind.SERIES), Kind.SERIES)
+        HomeRow.NEW_MOVIES -> Shelf(row.id, "Filmes novos", newest(Kind.MOVIE), Kind.MOVIE)
+        HomeRow.NEW_SERIES -> Shelf(row.id, "Séries novas", newest(Kind.SERIES), Kind.SERIES)
+        HomeRow.TOP_MOVIES -> Shelf(row.id, "Filmes com nota alta", best(Kind.MOVIE), Kind.MOVIE)
+        HomeRow.TOP_SERIES -> Shelf(row.id, "Séries com nota alta", best(Kind.SERIES), Kind.SERIES)
         else -> row.category?.let { (kind, category) ->
             val catalog = catalogs[kind] ?: return@let null
             val name = catalog.categories.firstOrNull { it.id == category }?.name ?: return@let null
@@ -247,11 +247,13 @@ private fun Hero(items: List<Title>, library: LibraryState, navigator: Navigator
             .statusBarsPadding()
             .padding(top = 74.dp)
             .graphicsLayer {
-                // Ao rolar, o destaque anda mais devagar que o resto e some aos poucos.
+                // Ao rolar, o destaque recua e some aos poucos.
                 if (list.firstVisibleItemIndex == 0) {
-                    val offset = list.firstVisibleItemScrollOffset.toFloat()
-                    translationY = offset * 0.28f
-                    alpha = 1f - (offset / size.height.coerceAtLeast(1f)) * 0.8f
+                    val gone = (list.firstVisibleItemScrollOffset / size.height.coerceAtLeast(1f)).coerceIn(0f, 1f)
+                    alpha = 1f - gone * 0.9f
+                    scaleX = 1f - gone * 0.12f
+                    scaleY = scaleX
+                    transformOrigin = TransformOrigin(0.5f, 1f)
                 }
             },
         horizontalAlignment = Alignment.CenterHorizontally,
@@ -292,9 +294,9 @@ private fun Hero(items: List<Title>, library: LibraryState, navigator: Navigator
                         title.name,
                         Modifier.fillMaxSize().graphicsLayer {
                             // A imagem desliza dentro da moldura, como se estivesse atrás dela.
-                            scaleX = 1.14f
-                            scaleY = 1.14f
-                            translationX = distance().coerceIn(-1f, 1f) * size.width * 0.06f
+                            scaleX = 1.06f
+                            scaleY = 1.06f
+                            translationX = distance().coerceIn(-1f, 1f) * size.width * 0.03f
                         },
                     )
                 }

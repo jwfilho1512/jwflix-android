@@ -153,9 +153,9 @@ private fun rowName(row: HomeRow, catalogs: Map<Kind, Catalog?>): String = when 
     HomeRow.CONTINUE -> "Continuar assistindo"
     HomeRow.FAVORITES -> "Minha lista"
     HomeRow.LIVE -> "TV ao vivo"
-    HomeRow.NEW_MOVIES -> "Filmes que acabaram de chegar"
-    HomeRow.NEW_SERIES -> "Séries atualizadas"
-    HomeRow.TOP_MOVIES -> "Filmes mais bem avaliados"
-    HomeRow.TOP_SERIES -> "Séries mais bem avaliadas"
+    HomeRow.NEW_MOVIES -> "Filmes novos"
+    HomeRow.NEW_SERIES -> "Séries novas"
+    HomeRow.TOP_MOVIES -> "Filmes com nota alta"
+    HomeRow.TOP_SERIES -> "Séries com nota alta"
     else -> row.category?.let { (kind, id) -> catalogs[kind]?.categories?.firstOrNull { it.id == id }?.name } ?: "Categoria indisponível"
 }
