@@ -45,6 +45,8 @@ jobs:
           adb install -r app.apk
           # As capturas sobem aos poucos, para dar para acompanhar.
           (while sleep 40; do bash tools/teste/publicar.sh capturas || true; done) &
+          envio=$!
+          trap 'kill $envio' EXIT
           timeout 600 python3 -u tools/teste/capturas.py capturas
 
       - name: Guarda as capturas
