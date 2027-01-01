@@ -177,55 +177,57 @@ private fun Main(graph: AppGraph, session: Session) {
     val route = entry?.destination?.route
     val onTab = tabs.any { it.route == route }
 
-    SharedTransitionLayout(Modifier.fillMaxSize()) {
-        CompositionLocalProvider(LocalSharedScope provides this) {
-            NavHost(
-                navController = nav,
-                startDestination = "home",
-                modifier = Modifier.fillMaxSize(),
-                enterTransition = { fadeIn(tween(320)) + scaleIn(tween(360, easing = FastOutSlowInEasing), 0.97f) },
-                exitTransition = { fadeOut(tween(200)) },
-                popEnterTransition = { fadeIn(tween(320)) },
-                popExitTransition = { fadeOut(tween(220)) + scaleOut(tween(300, easing = FastOutSlowInEasing), 0.96f) },
-            ) {
-                screen("home") { HomeScreen(session, navigator) }
-                screen("live") { LiveScreen(session, navigator) }
-                screen("movies") { BrowseScreen(session, navigator, Kind.MOVIE, null, isTab = true) }
-                screen("series") { BrowseScreen(session, navigator, Kind.SERIES, null, isTab = true) }
-                screen("search") { SearchScreen(session, navigator) }
-                screen("library") { LibraryScreen(session, navigator) }
-                screen("settings") { SettingsScreen(graph, session, navigator) }
-                screen("rows") { RowsScreen(session, navigator) }
-                composable(
-                    "browse/{kind}?category={category}",
-                    arguments = listOf(
-                        navArgument("kind") { type = NavType.StringType },
-                        navArgument("category") { type = NavType.StringType; defaultValue = "" },
-                    ),
-                ) { item ->
-                    CompositionLocalProvider(LocalNavScope provides this) {
-                        val kind = Kind.of(item.text("kind")) ?: Kind.MOVIE
-                        val category = item.text("category")?.ifEmpty { null }
-                        if (kind == Kind.LIVE) LiveScreen(session, navigator, category, isTab = false)
-                        else BrowseScreen(session, navigator, kind, category, isTab = false)
+    Box(Modifier.fillMaxSize()) {
+        SharedTransitionLayout(Modifier.fillMaxSize()) {
+            CompositionLocalProvider(LocalSharedScope provides this) {
+                NavHost(
+                    navController = nav,
+                    startDestination = "home",
+                    modifier = Modifier.fillMaxSize(),
+                    enterTransition = { fadeIn(tween(320)) + scaleIn(tween(360, easing = FastOutSlowInEasing), 0.97f) },
+                    exitTransition = { fadeOut(tween(200)) },
+                    popEnterTransition = { fadeIn(tween(320)) },
+                    popExitTransition = { fadeOut(tween(220)) + scaleOut(tween(300, easing = FastOutSlowInEasing), 0.96f) },
+                ) {
+                    screen("home") { HomeScreen(session, navigator) }
+                    screen("live") { LiveScreen(session, navigator) }
+                    screen("movies") { BrowseScreen(session, navigator, Kind.MOVIE, null, isTab = true) }
+                    screen("series") { BrowseScreen(session, navigator, Kind.SERIES, null, isTab = true) }
+                    screen("search") { SearchScreen(session, navigator) }
+                    screen("library") { LibraryScreen(session, navigator) }
+                    screen("settings") { SettingsScreen(graph, session, navigator) }
+                    screen("rows") { RowsScreen(session, navigator) }
+                    composable(
+                        "browse/{kind}?category={category}",
+                        arguments = listOf(
+                            navArgument("kind") { type = NavType.StringType },
+                            navArgument("category") { type = NavType.StringType; defaultValue = "" },
+                        ),
+                    ) { item ->
+                        CompositionLocalProvider(LocalNavScope provides this) {
+                            val kind = Kind.of(item.text("kind")) ?: Kind.MOVIE
+                            val category = item.text("category")?.ifEmpty { null }
+                            if (kind == Kind.LIVE) LiveScreen(session, navigator, category, isTab = false)
+                            else BrowseScreen(session, navigator, kind, category, isTab = false)
+                        }
                     }
-                }
-                composable(
-                    "detail/{kind}/{id}/{origin}",
-                    arguments = listOf(
-                        navArgument("kind") { type = NavType.StringType },
-                        navArgument("id") { type = NavType.IntType },
-                        navArgument("origin") { type = NavType.StringType },
-                    ),
-                ) { item ->
-                    CompositionLocalProvider(LocalNavScope provides this) {
-                        DetailScreen(
-                            session = session,
-                            navigator = navigator,
-                            kind = Kind.of(item.text("kind")) ?: Kind.MOVIE,
-                            id = item.arguments?.getInt("id") ?: 0,
-                            origin = item.text("origin").orEmpty(),
-                        )
+                    composable(
+                        "detail/{kind}/{id}/{origin}",
+                        arguments = listOf(
+                            navArgument("kind") { type = NavType.StringType },
+                            navArgument("id") { type = NavType.IntType },
+                            navArgument("origin") { type = NavType.StringType },
+                        ),
+                    ) { item ->
+                        CompositionLocalProvider(LocalNavScope provides this) {
+                            DetailScreen(
+                                session = session,
+                                navigator = navigator,
+                                kind = Kind.of(item.text("kind")) ?: Kind.MOVIE,
+                                id = item.arguments?.getInt("id") ?: 0,
+                                origin = item.text("origin").orEmpty(),
+                            )
+                        }
                     }
                 }
             }

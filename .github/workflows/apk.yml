@@ -58,7 +58,7 @@ jobs:
         if: failure()
         run: |
           [ -f build.log ] || exit 0
-          texto=$(grep -E '^e: |^ERROR|FAILED|What went wrong|error:|Execution failed|^> ' build.log | head -60 | sed 's#file:///home/runner/work/[^/]*/[^/]*/##; s/%/%25/g' | awk '{printf "%s%%0A", $0}')
+          texto=$(grep -E '^e: |^ERROR|FAILED|What went wrong|error:|Execution failed' build.log | head -60 | sed 's#file:///home/runner/work/[^/]*/[^/]*/##; s/%/%25/g' | awk '{printf "%s%%0A", $0}')
           echo "::error title=Falha na compilação::${texto}"
 
       - uses: actions/upload-artifact@v4
