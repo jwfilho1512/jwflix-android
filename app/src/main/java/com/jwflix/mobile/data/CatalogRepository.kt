@@ -16,7 +16,9 @@ import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.sync.Mutex
+import kotlinx.coroutines.sync.Semaphore
 import kotlinx.coroutines.sync.withLock
+import kotlinx.coroutines.sync.withPermit
 import kotlinx.coroutines.withContext
 
 sealed interface Load<out T> {
@@ -120,7 +122,31 @@ class CatalogRepository(
     suspend fun series(id: Int): SeriesDetail =
         seriesDetails[id] ?: client.series(account, id).also { seriesDetails[id] = it }
 
-    suspend fun epg(channelId: Int): List<EpgEntry> = client.epg(account, channelId)
+    private val epgCache = HashMap<Int, List<EpgEntry>>()
+    private val epgSlots = Semaphore(2)
+
+    /** Programação do canal. O que já foi lido vale até o programa no ar acabar. */
+    suspend fun epg(channelId: Int): List<EpgEntry> {
+        epgCache[channelId]?.let { known -> if (known.isEmpty() || current(known) != null) return known }
+        // Dois pedidos por vez: muitos servidores bloqueiam quem pede a grade de dezenas de canais juntos.
+        return epgSlots.withPermit { client.epg(account, channelId) }.also { epgCache[channelId] = it }
+    }
+
+    fun knownNow(channelId: Int): EpgEntry? = epgCache[channelId]?.let(::current)
+
+    /** Programa no ar, ou null quando o servidor não informa. A falta da grade não é um erro para quem assiste. */
+    suspend fun now(channelId: Int): EpgEntry? = try {
+        current(epg(channelId))
+    } catch (e: CancellationException) {
+        throw e
+    } catch (e: Exception) {
+        null
+    }
+
+    private fun current(entries: List<EpgEntry>): EpgEntry? {
+        val now = System.currentTimeMillis() / 1000
+        return entries.firstOrNull { now >= it.startSec && now < it.endSec }
+    }
 
     private companion object {
         const val MAX_AGE_MS = 12 * 60 * 60 * 1000L
