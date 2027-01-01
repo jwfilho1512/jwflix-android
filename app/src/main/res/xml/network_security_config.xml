@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- O endereço do servidor é digitado por quem usa o app, e boa parte dos servidores Xtream
+     só atende em http. Por isso o tráfego sem criptografia é aceito de propósito. O app tenta
+     https primeiro quando o endereço vem sem protocolo, e avisa na tela quando a conta usa http. -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>
