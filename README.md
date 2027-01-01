@@ -48,4 +48,4 @@ Os testes ficam em `app/src/test`. Em `tools/teste` há um servidor Xtream de me
 
 ## Assinatura
 
-O APK sai com uma chave de debug, criada na primeira execução e guardada no cache do GitHub Actions. Ela serve para instalar direto no aparelho, e não para publicar na Play Store. Se o GitHub apagar esse cache (acontece depois de 7 dias sem uso), a próxima versão sai com outra chave e o Android pede para desinstalar a anterior antes.
+O APK sai com uma chave de debug, criada na primeira execução e guardada no cache do GitHub Actions. Ela serve para instalar direto no aparelho, e não para publicar na Play Store. O GitHub apaga caches parados por 7 dias, então um fluxo curto lê esse cache a cada 5 dias. Se ele for apagado mesmo assim, a próxima versão sai com outra chave e o Android pede para desinstalar a anterior antes.

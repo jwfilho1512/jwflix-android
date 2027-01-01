@@ -2,7 +2,7 @@ name: APK
 
 on:
   push:
-    branches: ["**"]
+    branches-ignore: ["teste/**", "capturas"]
     paths-ignore: ["**.md"]
   workflow_dispatch:
 

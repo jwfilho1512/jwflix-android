@@ -1,0 +1,21 @@
+name: Mantém a chave de debug
+
+# O GitHub apaga caches parados por 7 dias. Sem a mesma chave, o APK novo não instala por cima do
+# anterior. Esta execução só lê o cache, para ele continuar valendo. Dura alguns segundos.
+on:
+  schedule:
+    - cron: "0 9 */5 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  chave:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/cache/restore@v4
+        with:
+          path: ~/.android/debug.keystore
+          key: debug-keystore-v1
