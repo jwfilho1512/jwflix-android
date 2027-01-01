@@ -14,7 +14,13 @@ from pathlib import Path
 OUT = Path(sys.argv[1])
 OUT.mkdir(parents=True, exist_ok=True)
 APP = "com.jwflix.mobile"
+STARTED = time.time()
 problems = []
+
+
+def note(text):
+    with (OUT / "passos.txt").open("a") as file:
+        file.write(f"{time.time() - STARTED:6.1f}s {text}\n")
 
 
 def adb(*args, binary=False):
@@ -25,7 +31,7 @@ def adb(*args, binary=False):
 def nodes():
     for _ in range(4):
         adb("shell", "rm", "-f", "/sdcard/tela.xml")
-        adb("shell", "uiautomator", "dump", "/sdcard/tela.xml")
+        said = adb("shell", "uiautomator", "dump", "/sdcard/tela.xml").strip()
         text = adb("exec-out", "cat", "/sdcard/tela.xml")
         if text.startswith("<?xml"):
             found = []
@@ -33,6 +39,7 @@ def nodes():
                 box = list(map(int, re.findall(r"\d+", node.get("bounds", "0 0 0 0"))))
                 found.append((node.get("text") or "", node.get("content-desc") or "", box))
             return found
+        note(f"uiautomator: {said[:120]}")
         time.sleep(1)
     return []
 
@@ -53,6 +60,7 @@ def wait(label, seconds=25, exact=True):
             return box
         time.sleep(0.7)
     problems.append(f"não apareceu: {label}")
+    note(f"não apareceu: {label}; na tela: {[t or d for t, d, _ in nodes() if t or d][:25]}")
     shot(f"falha-{len(problems)}")
     return None
 
@@ -69,6 +77,7 @@ def touch(x, y):
 
 
 def shot(name):
+    note(f"captura {name}")
     (OUT / f"{name}.png").write_bytes(adb("exec-out", "screencap", "-p", binary=True))
 
 
@@ -90,7 +99,8 @@ def main():
     back()
     shot("02-login-preenchido")
     tap("Entrar")
-    wait("Assistir", 40)
+    if not wait("Assistir", 40) and not wait("Ver episódios", 5):
+        finish()
     time.sleep(4)
     shot("03-inicio")
     adb("shell", "input", "swipe", "540", "1700", "540", "600", "500")
@@ -150,6 +160,10 @@ def main():
     time.sleep(2)
     shot("18-listas")
 
+    finish()
+
+
+def finish():
     log = adb("logcat", "-d")
     (OUT / "logcat.txt").write_text("\n".join(l for l in log.splitlines() if "jwflix" in l.lower() or "AndroidRuntime" in l or " E " in l)[-60000:])
     if "FATAL EXCEPTION" in log and APP in log:

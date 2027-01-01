@@ -43,16 +43,13 @@ jobs:
         run: |
           export PATH="$ANDROID_HOME/platform-tools:$PATH"
           adb install -r app.apk
-          timeout 900 python3 tools/teste/capturas.py capturas
+          # As capturas sobem aos poucos, para dar para acompanhar.
+          (while sleep 40; do bash tools/teste/publicar.sh capturas || true; done) &
+          timeout 600 python3 -u tools/teste/capturas.py capturas
 
       - name: Guarda as capturas
         if: always()
         run: |
           [ -d capturas ] || exit 0
           [ -f capturas/resultado.txt ] && echo "::notice title=Resultado::$(head -c 3000 capturas/resultado.txt | sed 's/%/%25/g' | awk '{printf "%s%%0A", $0}')"
-          cd capturas
-          git init -q -b capturas
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A && git commit -qm "Capturas da execução ${{ github.run_number }}"
-          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" capturas
+          bash tools/teste/publicar.sh capturas
