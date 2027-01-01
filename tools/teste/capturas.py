@@ -103,9 +103,10 @@ def main():
     shot("01-login")
     tap("Servidor ou link da lista")
     write("http://10.0.2.2:8080")
-    tap("Usuário")
+    # Com o teclado aberto a tela rola, então a troca de campo vai pelo Tab e não pela posição.
+    adb("shell", "input", "keyevent", "TAB")
     write("teste")
-    tap("Senha")
+    adb("shell", "input", "keyevent", "TAB")
     write("senha-de-teste")
     back()
     shot("02-login-preenchido")
