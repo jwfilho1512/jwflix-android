@@ -43,13 +43,23 @@ jobs:
             -dname "CN=Android Debug,O=Android,C=US" -keyalg RSA -keysize 2048 -validity 10000
 
       - name: Testes
-        run: ./gradlew testReleaseUnitTest --stacktrace
+        run: |
+          set -o pipefail
+          ./gradlew testReleaseUnitTest 2>&1 | tee build.log
 
       - name: Monta o APK
         run: |
-          ./gradlew assembleRelease --stacktrace
+          set -o pipefail
+          ./gradlew assembleRelease 2>&1 | tee build.log
           mkdir -p saida
           cp app/build/outputs/apk/release/app-release.apk "saida/JWFlix-1.0.${{ github.run_number }}.apk"
+
+      - name: Resume os erros na página da execução
+        if: failure()
+        run: |
+          [ -f build.log ] || exit 0
+          texto=$(grep -E '^e: |^ERROR|FAILED|What went wrong|error:|Execution failed|^> ' build.log | head -60 | sed 's#file:///home/runner/work/[^/]*/[^/]*/##; s/%/%25/g' | awk '{printf "%s%%0A", $0}')
+          echo "::error title=Falha na compilação::${texto}"
 
       - uses: actions/upload-artifact@v4
         with:
