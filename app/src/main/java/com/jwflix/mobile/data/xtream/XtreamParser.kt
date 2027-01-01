@@ -59,9 +59,10 @@ object XtreamParser {
     fun categories(stream: InputStream): List<Category> = objects(stream) { item ->
         val id = item.str("category_id") ?: return@objects null
         Category(id, item.str("category_name") ?: "Sem nome")
-    }
+    }.distinctBy { it.id }
 
-    fun titles(kind: Kind, stream: InputStream): List<Title> = objects(stream) { title(kind, it) }
+    /** Alguns servidores repetem o mesmo item na lista; fica só o primeiro, porque as telas usam o id como chave. */
+    fun titles(kind: Kind, stream: InputStream): List<Title> = objects(stream) { title(kind, it) }.distinctBy { it.id }
 
     private fun title(kind: Kind, item: JsonObject): Title? {
         val id = item.int(if (kind == Kind.SERIES) "series_id" else "stream_id") ?: return null

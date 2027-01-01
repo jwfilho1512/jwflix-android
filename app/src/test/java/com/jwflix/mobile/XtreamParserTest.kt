@@ -83,6 +83,13 @@ class XtreamParserTest {
     }
 
     @Test
+    fun itemRepetidoEntraUmaVezSo() {
+        val items = XtreamParser.titles(Kind.LIVE, stream("""[{"stream_id":1,"name":"A"},{"stream_id":"1","name":"A de novo"},{"stream_id":2,"name":"B"}]"""))
+        assertEquals(listOf("A", "B"), items.map { it.name })
+        assertEquals(1, XtreamParser.categories(stream("""[{"category_id":1,"category_name":"X"},{"category_id":"1","category_name":"Y"}]""")).size)
+    }
+
+    @Test
     fun objetoDeErroNoLugarDaListaDaVazio() {
         assertTrue(XtreamParser.titles(Kind.LIVE, stream("""{"error":"x"}""")).isEmpty())
     }
